@@ -1,0 +1,40 @@
+Execution test on made-up files. Only passed or failed is recorded.
+01_panel.py finishes: passed
+panel equals a second calculation job by job (workers kept, focal jobs, earnings, tenure): passed
+16 months per worker, November and December 2022 absent: passed
+matching covariates of one worker equal a hand calculation: passed
+02_match.py finishes: passed
+every matched treated worker has a matched control within the caliper: passed
+control uses add up to the number of pairs: passed
+matched treated scores lie on the common support: passed
+balance table: p-value equals a standard t test: passed
+without replacement: as many controls as treated, each used once: passed
+03_did.py static model finishes: passed
+coefficient equals a regression with worker and month dummies: passed
+clustered standard error equals it after the small-sample factor: passed
+adjusted R-squared equals it: passed
+observations are workers times 16: passed
+weighted version equals weighted dummy regression: passed
+event model: 15 monthly coefficients, -6 to -2 and 0 to +9: passed
+interaction model by us: the three terms of the paper's table: passed
+interaction model by experienced: the three terms of the paper's table: passed
+planted effect inside the 95 percent interval: passed
+tenure is dropped when the fixed effects absorb it: passed
+mean after minus mean before of the monthly coefficients equals the static one: passed
+01 switch --active focal: passed
+01 switch --active-before 2022-05-01: passed
+01 switch --cov-before 2022-11-01: passed
+01 switch --last 2023-12: passed
+01 switch --first 2022-07: passed
+01 switch --skip : passed
+02 switch --model probit: passed
+02 switch --replacement no: passed
+02 switch --missing flag: passed
+02 switch --caliper .0005: passed
+03 switch --log ihs: passed
+03 switch --weights matches: passed
+03 switch --correction none: passed
+03 switch --after 2023-03: passed
+common support drops treated workers outside the control scores: passed
+01 stops when a worker appears twice: passed
+03 stops when no worker has the country asked for: passed

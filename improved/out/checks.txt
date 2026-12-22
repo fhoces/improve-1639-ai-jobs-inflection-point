@@ -1,0 +1,34 @@
+Checks by arithmetic on printed numbers. The main output (Table 4) was not run: the records are not public.
+
+1. Counts
+Table 4: 36416 observations / 2276 workers = 16 months (paper, p. 17: 6 + 10 = 16): agrees
+Table 6: 50224 observations / 3139 workers = 16 months (paper, p. 17: 6 + 10 = 16): agrees
+Table 2, construction design: 86688 / 16 = 5418 workers, of 6293 gathered (p. 17): agrees
+Table 2, translation: 91744 / 16 = 5734 workers, of 7181 gathered (p. 17): agrees
+Table 2, web development: 172448 / 16 = 10778 workers, of 13230 gathered (p. 17): agrees
+Table 8, translation: 53289 / 31 months (May 2022 to January 2025 without November and December 2022) = 1719 workers: agrees
+Table 8, web development: 66092 / 31 months (May 2022 to January 2025 without November and December 2022) = 2132 workers: agrees
+Months without a job are therefore in the sample, so the logarithm must accept zero.
+3139 is odd, so the matched sample is not made of distinct pairs. The likely reading is that controls are reused.
+
+2. Percentages of the text (pp. 19 and 20)
+exp(-0.094) - 1 = -9.0 percent, printed -9.0: agrees
+exp(-0.353) - 1 = -29.7 percent, printed -29.7: agrees
+exp(0.062) - 1 = 6.4 percent, printed 6.4: agrees
+exp(0.51) - 1 = 66.5 percent, printed 66.5: agrees
+
+3. Mean of Table 7 after the release minus mean before, against the static coefficient
+Translation, log(Fjobnum), Table 4: -0.0942, printed -0.094: agrees (rounding allows 0.0014)
+Translation, log(Fjobearn), Table 4: -0.3530, printed -0.353: agrees (rounding allows 0.0014)
+Web development, log(Fjobnum), Table 6: 0.0617, printed 0.062: agrees (rounding allows 0.0014)
+Web development, log(Fjobearn), Table 6: 0.5093, printed 0.510: agrees (rounding allows 0.0014)
+
+4. Evidence on choices the paper does not state
+Table 2, construction design: 14312 of 86688 worker-months have a job price, so 83 percent have no focal job
+Table 2, translation: 17449 of 91744 worker-months have a job price, so 81 percent have no focal job
+Table 2, web development: 35398 of 172448 worker-months have a job price, so 79 percent have no focal job
+Matched workers: 2276 (Table 4), 3139 (Table 6), 1719 and 2132 (Table 8, by the division above). Two of the four are odd.
+Table 3: the five p-values need n1 n2 / (n1 + n2) of at least 805; 2276 workers counted once give at most 569: more observations than workers
+Table 5: the five p-values need n1 n2 / (n1 + n2) of at least 1148; 3139 workers counted once give at most 785: more observations than workers
+This fits controls counted once per match. It would also fit a spread after matching at least 16 percent smaller than before, for every covariate, with differences divided by the spread before.
+Translation workers: the mean tenure of Table 2 allows a mean log(1 + experience), counted to November 2022, of at most 3.616 for all active workers. Table 3 prints 3.628 before matching: the matching started from a part of them

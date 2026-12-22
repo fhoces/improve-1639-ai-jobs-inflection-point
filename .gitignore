@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+# platform records (not public) and the files the scripts write from them
+improved/inputs/
+*.csv
+# made-up test files: the test makes them in a temporary folder and deletes them; these lines catch any left by hand
+improved/test/*.csv
+improved/test/tmp*/
